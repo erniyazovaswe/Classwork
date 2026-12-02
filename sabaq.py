@@ -1,15 +1,16 @@
 #classwork-1
+duris_parol = "admin123"
+urinis = 0
+maks_urinis = 3
 
-son = 1
-while son <= 10:
-    print(son)
-    son += 1
+while urinis < maks_urinis:
+    parol = input("Parol: ")
+    urinis += 1
 
-#classwork-2
-son = 20
-
-i = 2
-
-while i <= son:
-    print(i)
-    i += 2
+    if parol == duris_parol:
+        print("Tizimga xush kelibsiz!")
+        break
+    else:
+        print("Qate parol!")
+        if urinis == maks_urinis:
+            print("Hisob bloklandi!")
